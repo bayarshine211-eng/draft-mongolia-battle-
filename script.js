@@ -1,44 +1,65 @@
-
-function selectBattle(category) {
-    alert("You selected: " + category);
-
-    localStorage.setItem("selectedBattle", category);
-
-    const choice = confirm(
-        category + " эхлүүлэх үү?"
-    );
-
-    if (choice) {
-        startDraft(category);
-    }
-}
-
-function startDraft(category) {
-    const roomCode = Math.random()
-        .toString(36)
-        .substring(2, 8)
-        .toUpperCase();
-
-    alert(
-        "DRAFT MONGOLIA\n\n" +
-        "Battle: " + category +
-        "\nRoom Code: " + roomCode +
-        "\n\nDraft room created!"
-    );
-
-    localStorage.setItem("roomCode", roomCode);
-}
-
-document.addEventListener("DOMContentLoaded", function() {
-
-    console.log("DRAFT MONGOLIA is ready!");
-
-    const startButton = document.querySelector(".start-btn");
-
-    if (startButton) {
-        startButton.addEventListener("click", function() {
-            alert("Choose your battle below!");
-        });
-    }
-
-});
+const battleData = {
+    "Car Battle": [
+        "Toyota Land Cruiser 300",
+        "Toyota Prius 30",
+        "Lexus LX 600",
+        "Mercedes-Benz G63 AMG",
+        "BMW M5 Competition",
+        "Nissan Patrol Y62",
+        "Porsche 911 GT3",
+        "Audi RS7",
+        "Toyota Crown",
+        "Range Rover Autobiography"
+    ],
+    "Rapper Battle": [
+        "Ginjin",
+        "Mrs M",
+        "Big Gee",
+        "Roockie",
+        "Vandebo",
+        "Desant",
+        "Tsetse",
+        "Maberrant",
+        "Enerel",
+        "Rokit Bay"
+    ],
+    "Football Battle": [
+        "Lionel Messi",
+        "Cristiano Ronaldo",
+        "Kylian Mbappe",
+        "Erling Haaland",
+        "Kevin De Bruyne",
+        "Jude Bellingham",
+        "Vinicius Jr",
+        "Luka Modric",
+        "Rodri",
+        "Mohamed Salah"
+    ],
+    "Basketball Battle": [
+        "LeBron James",
+        "Stephen Curry",
+        "Michael Jordan",
+        "Kobe Bryant",
+        "Kevin Durant",
+        "Nikola Jokic",
+        "Giannis Antetokounmpo",
+        "Luka Doncic",
+        "Shaquille O'Neal",
+        "Jayson Tatum"
+    ],
+    "Gaming Battle": [
+        "CS2",
+        "Dota 2",
+        "Valorant",
+        "Mobile Legends",
+        "PUBG",
+        "League of Legends",
+        "GTA VI",
+        "Elden Ring",
+        "Minecraft",
+        "FC 26"
+    ],
+    "Anime Battle": [
+        "Naruto Uzumaki",
+        "Monkey D. Luffy",
+        "Son Goku",
