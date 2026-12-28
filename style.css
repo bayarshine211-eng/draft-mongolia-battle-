@@ -1,0 +1,207 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0b12;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    height: 80px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #11111c;
+    border-bottom: 1px solid #29293b;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.logo span {
+    color: #a855f7;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #ccccdd;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a855f7;
+}
+
+button {
+    cursor: pointer;
+}
+
+.login-btn {
+    background: #a855f7;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background: radial-gradient(
+        circle at center,
+        #292044 0%,
+        #0b0b12 65%
+    );
+}
+
+.welcome {
+    color: #b879ff;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 9vw, 85px);
+    font-weight: 900;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: #a855f7;
+}
+
+.subtitle {
+    color: #aaaabb;
+    line-height: 2;
+}
+
+.start-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 16px 35px;
+    background: #a855f7;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.battles {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.battles h2 {
+    font-size: 32px;
+}
+
+.section-desc {
+    color: #9999aa;
+    margin: 15px 0 40px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.category-card {
+    background: #151522;
+    border: 1px solid #303044;
+    border-radius: 14px;
+    padding: 30px 20px;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+    border-color: #a855f7;
+    box-shadow: 0 0 25px #a855f733;
+}
+
+.category-icon {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.category-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.category-card p {
+    color: #9999aa;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.category-card button {
+    background: #a855f7;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.about {
+    text-align: center;
+    padding: 70px 20px;
+    background: #11111c;
+}
+
+.about p {
+    color: #aaaabb;
+    margin-top: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 35px;
+    color: #777788;
+}
+
+@media (max-width: 700px) {
+    .header {
+        padding: 0 15px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .login-btn {
+        padding: 9px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .battles {
+        padding: 60px 18px;
+    }
+}
