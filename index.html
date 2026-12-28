@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DRAFT MONGOLIA - Online Multiplayer Draft Battle">
+    <title>DRAFT MONGOLIA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">DRAFT <span>MONGOLIA</span></div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#battles">Battles</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <button class="login-btn">LOGIN</button>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <p class="welcome">WELCOME TO DRAFT MONGOLIA</p>
+
+            <h1>CHOOSE YOUR<br>
+                <span>BATTLE.</span>
+            </h1>
+
+            <p class="subtitle">
+                Сонго. Өрсөлд. Ял.
+                <br>
+                Create your team and challenge your friends.
+            </p>
+
+            <a href="#battles" class="start-btn">
+                START DRAFT →
+            </a>
+        </section>
+
+        <section class="battles" id="battles">
+
+            <h2>CHOOSE YOUR BATTLE</h2>
+            <p class="section-desc">
+                Choose a category and start drafting.
+            </p>
+
+            <div class="category-grid">
+
+                <div class="category-card">
+                    <div class="category-icon">🚗</div>
+                    <h3>CAR BATTLE</h3>
+                    <p>Build your dream car team.</p>
+                    <button onclick="selectBattle('Car Battle')">
+                        SELECT →
+                    </button>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🎤</div>
+                    <h3>RAPPER BATTLE</h3>
+                    <p>Choose the best Mongolian rappers.</p>
+                    <button onclick="selectBattle('Rapper Battle')">
+                        SELECT →
+                    </button>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">⚽</div>
+                    <h3>FOOTBALL BATTLE</h3>
+                    <p>Build your dream football team.</p>
+                    <button onclick="selectBattle('Football Battle')">
+                        SELECT →
+                    </button>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🏀</div>
+                    <h3>BASKETBALL BATTLE</h3>
+                    <p>Pick your basketball legends.</p>
+                    <button onclick="selectBattle('Basketball Battle')">
+                        SELECT →
+                    </button>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🎮</div>
+                    <h3>GAMING BATTLE</h3>
+                    <p>Choose your gaming favorites.</p>
+                    <button onclick="selectBattle('Gaming Battle')">
+                        SELECT →
+                    </button>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🎌</div>
+                    <h3>ANIME BATTLE</h3>
+                    <p>Build your anime dream team.</p>
+                    <button onclick="selectBattle('Anime Battle')">
+                        SELECT →
+                    </button>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">👑</div>
+                    <h3>CUSTOM BATTLE</h3>
+                    <p>Create your own draft category.</p>
+                    <button onclick="selectBattle('Custom Battle')">
+                        SELECT →
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2>YOUR BATTLE. YOUR RULES.</h2>
+            <p>
+                Challenge your friends, build your dream team
+                and decide who has the best draft.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>DRAFT MONGOLIA</h3>
+        <p>© 2026 DRAFT MONGOLIA. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
